@@ -1,0 +1,12 @@
+PASS normal
+PASS two samples
+PASS interrupted sequence
+PASS smoke alarm
+PASS unsafe reset blocked
+PASS alarm latch
+PASS safe reset
+PASS temperature alarm
+PASS invalid ADC
+PASS invalid reset blocked
+PASS fault reset
+PASS out of range
