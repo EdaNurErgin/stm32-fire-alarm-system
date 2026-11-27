@@ -1,0 +1,7 @@
+1. ZIP'i açın. README.md, .gitignore ve tests klasörünü C:\Projects\FireAlarmSystem içine kopyalayın.
+2. main.c yedek olarak verilmiştir; mevcut başarılı derlenen Core/Src/main.c aynı ise değiştirmeyin. Proje köküne main.c kopyalamayın.
+3. CubeIDE'de projeye sağ tıklayıp Refresh seçin. tests klasöründe yalnız Python ve metin dosyaları var; STM32 derlemesine C test dosyası eklenmez.
+4. İsteğe bağlı yerel test: Python 3 ve GCC kurulu terminalde proje kökünden python tests/run_tests.py çalıştırın.
+5. Teslim için kendi proje klasörünüzü kullanın. Core, Drivers, FireAlarmSystem.ioc, linker script, startup dosyaları ve proje ayarları (.project, .cproject, .mxproject varsa) korunmalı. Debug ve Release klasörlerini dahil etmeyin.
+6. GitHub'a yükleyin veya proje klasörünü ZIP yapın. CV'nizi ayrıca ekleyin.
+Bu ek paket tek başına tam STM32 projesi değildir; yerel projenizdeki çevre birimi dosyaları ve .ioc gereklidir.
